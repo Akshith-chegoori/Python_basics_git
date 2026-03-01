@@ -1,0 +1,10 @@
+x=5
+y=7.54
+z=8+9j
+name='kmec'
+col1={1,2,3,4,"hi","i","love","u",106,143}
+col2=('h','a','i')
+col3=[10,20,30]
+col4={(1,'hai'),(2,'hello')}
+col5={"name":"kmec","code":1234}
+print(col1)

@@ -1,0 +1,5 @@
+a=int(input("Enter 4 numbers"))
+b=int(input())
+c=int(input())
+d=int(input())
+print(max(a,b,c,d))
