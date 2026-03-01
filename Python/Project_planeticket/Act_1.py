@@ -47,13 +47,18 @@ def book_seat(plane, class_choice, window_pref):
                     window_type = "Window"
                 else:
                     window_type = "Normal"
+                if meals==1:
+                    menu="Veg" 
+                else:
+                    menu="Non Veg"    
 
                 bookings[booking_id] = {
                     "name": name,
                     "seat": seat_number,
                     "class": class_type,
                     "type": window_type,
-                    "price": price
+                    "price": price,
+                    "meals":menu
                 }
 
                 total_revenue += price
@@ -67,6 +72,7 @@ def book_seat(plane, class_choice, window_pref):
                 print(f"Seat Type: {window_type}")
                 print(f"Total Amount: ₹{price}")
                 print(f"Booking ID: {booking_id}")
+                print(f"Menu:{menu}")
                 print("---------------------------")
 
                 return
@@ -131,6 +137,14 @@ while True:
         except ValueError:
             print("Please enter 1 or 2.")
             continue
+        try:
+            meals=int(input("Enter 1 for veg 2 for, 2 for non veg"))
+            if meals not in [1,2]:
+                print("Invalid meal choice")
+                continue
+        except ValueError:
+            print("Please enter 1 or 2")
+            continue    
         book_seat(plane, ti, win)
 
     elif choice == 2:
